@@ -1,1 +1,0 @@
-Due to a lot of usage of the API in recent months (1.35M requests only last month 😮), I've decided to add a basic rate limiting (both throttle and daily/monthly) to make sure the servers don't get overwhelmed by usage. More info can be found here: https://github.com/w3slley/bookcover-api/blob/main/docs/rate-limiting.md.
